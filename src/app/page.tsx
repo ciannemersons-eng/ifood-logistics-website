@@ -12,7 +12,6 @@ import { IndustriesSection } from "@/components/sections/IndustriesSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { PartnersSection } from "@/components/sections/PartnersSection";
 import { AffiliatesSection } from "@/components/sections/AffiliatesSection";
-import { ExpansionSection } from "@/components/sections/ExpansionSection";
 import { InquirySection } from "@/components/sections/InquirySection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { StructuredData } from "@/components/StructuredData";
@@ -44,7 +43,6 @@ export default async function HomePage() {
         <ProcessSection content={content.process} />
         <PartnersSection content={content.partners} />
         <AffiliatesSection content={content.affiliates} />
-        <ExpansionSection content={content.expansion} />
         <InquirySection content={content.inquiry} />
         <FaqSection content={content.faq} />
       </main>
