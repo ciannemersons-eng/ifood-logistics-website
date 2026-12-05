@@ -294,7 +294,7 @@ export const fallbackContent: LandingPageContent = {
         id: "backup-power",
         title: "Backup Power",
         description:
-          "Two Caterpillar generator sets with a stated combined capacity of 650 kVA support operational continuity during power interruptions. Confirm the final published capacity before launch.",
+          "Two high-capacity Caterpillar generator sets support operational continuity during power interruptions.",
         image: { url: ph(800, 600, "Generator Sets", "0B3A73"), alt: "Backup generator sets", isVisible: true },
         icon: { mode: "library", libraryKey: "batteryCharging" },
         isVisible: true,
